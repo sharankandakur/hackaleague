@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Funded Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Funded Expense Tracker</h2>
+  <h4>proof of work to NGOs</h4>
+
+  <button class="connect-btn" onclick="connectWallet()">Connect Wallet</button>
+
+  <div class="form-box">
+    <input type="text" id="title" placeholder="Expense Title" />
+    <input type="number" id="amount" placeholder="Amount (ETH)" />
+    <button onclick="addExpense()">Add Expense</button>
+  </div>
+
+  <h3>All Expenses done:</h3>
+  <ul id="expenseList"></ul>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.6.2/dist/ethers.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
